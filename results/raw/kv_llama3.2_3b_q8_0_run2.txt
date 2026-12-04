@@ -1,0 +1,47 @@
+﻿Model: llama3.2:3b
+KV cache type (label): q8_0
+Run: 2
+Ollama version: 0.40.15
+Date: 2026-12-03T20:18:10
+
+--- KV q8_0 | num_ctx 4096 ---
+context length (server):  4096
+RAM (model + KV cache):   2.35 GB
+total duration:           157.42 s
+load duration:            2.666 s
+prompt eval count:        2050 token(s)
+prompt eval duration:     139.435 s
+prompt eval rate:         14.7 tokens/s
+eval count:               64 token(s)
+eval duration:            15.291 s
+eval rate:                4.19 tokens/s
+answer: The library was a place of wonder, a sanctuary for those who sought knowledge and escape. It was a hub of activity, with people of all ages and backgrounds coming to peruse its shelves, attend lectures, and participate in workshops. The library's hours were meticulously recorded, with each day's opening and closing times meticulously
+
+--- KV q8_0 | num_ctx 8192 ---
+context length (server):  8192
+RAM (model + KV cache):   2.69 GB
+total duration:           534.049 s
+load duration:            2.652 s
+prompt eval count:        4098 token(s)
+prompt eval duration:     509.272 s
+prompt eval rate:         8.05 tokens/s
+eval count:               64 token(s)
+eval duration:            22.079 s
+eval rate:                2.9 tokens/s
+answer: The library stood as a beacon of knowledge and learning, its stone walls bearing witness to the countless hours of study, research, and discovery that had taken place within its hallowed halls. For generations, the library had been a cornerstone of the community, a place where people of all ages and backgrounds could come to explore,
+
+--- KV q8_0 | num_ctx 16384 ---
+context length (server):  16384
+RAM (model + KV cache):   3.21 GB
+total duration:           1985.298 s
+load duration:            3.911 s
+prompt eval count:        8194 token(s)
+prompt eval duration:     1943.216 s
+prompt eval rate:         4.22 tokens/s
+eval count:               64 token(s)
+eval duration:            38.061 s
+eval rate:                1.68 tokens/s
+answer: The library stood as a sentinel on the corner of Main and Elm, its stone façade bearing the weight of countless stories and secrets. For decades, it had watched as the world outside its walls changed with the seasons, as children grew up and moved away, and as new families came to call the city home.
+
+Inside
+

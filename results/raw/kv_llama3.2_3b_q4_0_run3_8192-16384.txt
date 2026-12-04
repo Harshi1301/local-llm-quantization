@@ -1,0 +1,47 @@
+﻿Model: llama3.2:3b
+KV cache type (label): q4_0
+Run: 3
+Ollama version: 0.40.15
+Date: 2026-12-04T13:04:28
+
+--- KV q4_0 | num_ctx 4096 ---
+context length (server):  4096
+RAM (model + KV cache):   2.23 GB
+total duration:           146.866 s
+load duration:            15.552 s
+prompt eval count:        2050 token(s)
+prompt eval duration:     120.666 s
+prompt eval rate:         16.99 tokens/s
+eval count:               64 token(s)
+eval duration:            10.535 s
+eval rate:                6.07 tokens/s
+answer: The library was a place of quiet reverence, a sanctuary for those seeking knowledge and solace. It stood tall and proud, its stone façade bearing the weight of centuries of stories, its doors creaking open to welcome the curious and the wise.
+
+As the sun rose over the city, the library came to life
+
+--- KV q4_0 | num_ctx 8192 ---
+context length (server):  8192
+RAM (model + KV cache):   2.46 GB
+total duration:           525.171 s
+load duration:            5.504 s
+prompt eval count:        4098 token(s)
+prompt eval duration:     496.67 s
+prompt eval rate:         8.25 tokens/s
+eval count:               64 token(s)
+eval duration:            22.945 s
+eval rate:                2.79 tokens/s
+answer: The library stood as a testament to the power of knowledge and learning, its stone walls bearing witness to the countless hours of study, contemplation, and discovery that had taken place within its hallowed halls. For generations, the library had been a beacon of learning, a place where minds were expanded, and ideas were born
+
+--- KV q4_0 | num_ctx 16384 ---
+context length (server):  16384
+RAM (model + KV cache):   2.74 GB
+total duration:           1596.305 s
+load duration:            2.908 s
+prompt eval count:        8194 token(s)
+prompt eval duration:     1561.687 s
+prompt eval rate:         5.25 tokens/s
+eval count:               64 token(s)
+eval duration:            31.645 s
+eval rate:                2.02 tokens/s
+answer: The library was a place of wonder, a sanctuary for those who sought knowledge and escape. Its doors opened at nine in the morning, and its patrons flocked to it, eager to devour the words within its walls. The library's hours were a constant, a reassuring rhythm that brought comfort to those who relied on it
+

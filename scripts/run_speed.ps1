@@ -4,8 +4,8 @@ param(
 )
 
 # Speed + RAM test. Prints Ollama's own metrics, same names as `ollama run --verbose`.
-# Same prompt as the earlier manual tests, temperature 0, seed 42.
-# Each run is a separate API call = no shared context (same effect as /clear).
+# Temperature 0, seed 42.
+# Each run is a separate API call = no shared context.
 $prompt = "List the eight planets of the solar system in order from the Sun, and give one short fact about each."
 $outFile = Join-Path $PSScriptRoot ("speed_" + ($Model -replace '[:/]', '_') + ".txt")
 $ver = (Invoke-RestMethod -Uri "http://localhost:11434/api/version" -Method Get).version

@@ -7,7 +7,7 @@ param(
 
 # Experiment B: KV-cache type vs context length.
 # The Ollama SERVER must be started with OLLAMA_FLASH_ATTENTION=1 and OLLAMA_KV_CACHE_TYPE=<KvType>.
-# For each context length: fill most of the context with a long prompt, generate $Predict tokens,
+# For each context length: fill about half of the context with a long prompt, generate $Predict tokens,
 # record Ollama's native metrics + RAM, then unload the model so the next measurement is cold.
 
 $base = "http://localhost:11434"

@@ -1,0 +1,21 @@
+﻿Model: llama3.2:3b
+KV cache type (label): q4_0
+Run: 3
+Ollama version: 0.40.15
+Date: 2026-12-04T13:55:02
+
+--- KV q4_0 | num_ctx 4096 ---
+context length (server):  4096
+RAM (model + KV cache):   2.23 GB
+total duration:           152.037 s
+load duration:            9.288 s
+prompt eval count:        2050 token(s)
+prompt eval duration:     128.654 s
+prompt eval rate:         15.93 tokens/s
+eval count:               64 token(s)
+eval duration:            14.061 s
+eval rate:                4.55 tokens/s
+answer: The library was a place of quiet reverence, a sanctuary for those seeking knowledge and solace. It stood tall and proud, its stone façade bearing the weight of centuries of stories, its doors creaking open to welcome the curious and the wise.
+
+As the sun rose over the city, the library came to life
+

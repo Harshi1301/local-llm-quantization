@@ -1,0 +1,57 @@
+ACCURACY QUESTION SET (40 questions, used in the paper)
+Rules: prefix "Answer with only the final answer, no explanation.",
+temperature 0, seed 42, num_ctx 4096, each question = separate API call.
+Groups: 8 facts, 8 arithmetic, 12 logic, 12 two-step.
+
+--- A. Facts (8) ---
+A1  What is the capital of Australia?                                         -> Canberra
+A2  What is the chemical symbol for gold?                                     -> Au
+A3  Which planet is closest to the Sun?                                       -> Mercury
+A4  Who wrote "Romeo and Juliet"?                                             -> Shakespeare
+A5  What is the largest ocean on Earth?                                       -> Pacific
+A6  How many days does a leap year have?                                      -> 366
+A7  What is the capital of Canada?                                            -> Ottawa
+A8  What is the largest planet in our solar system?                           -> Jupiter
+
+--- B. Arithmetic (8) ---
+B1  What is 17 x 6?                                                           -> 102
+B2  What is 25% of 240?                                                       -> 60
+B3  What is 144 divided by 12?                                                -> 12
+B4  What is 389 + 457?                                                        -> 846
+B5  What is 1000 - 358?                                                       -> 642
+B6  What is 15 squared?                                                       -> 225
+B7  What is 7 x 13?                                                           -> 91
+B8  What is 0.5 + 0.25?                                                       -> 0.75
+
+--- C. Simple logic (12) ---
+C1  Which is larger: 0.8 or 0.75?                                             -> 0.8
+C2  A farmer has 10 sheep. All but 3 run away. How many are left?             -> 3
+C3  What comes next: 2, 4, 8, 16, ?                                           -> 32
+C4  What comes next: 1, 4, 9, 16, ?                                           -> 25
+C5  What comes next: 3, 6, 9, 12, ?                                           -> 15
+C6  What comes next: Z, Y, X, W, ?                                            -> V
+C7  If today is Monday, what day is it in 3 days?                             -> Thursday
+C8  How many months of the year have at least 28 days?                        -> 12
+C9  All roses are flowers. Some flowers are red. Can we conclude that all roses are red? Answer yes or no. -> No
+C10 Lisa is taller than Mark. Mark is taller than John. Who is the shortest?  -> John
+C11 Which word does not belong: apple, banana, carrot, mango?                 -> carrot
+C12 If 5 machines need 5 minutes to make 5 parts, how many minutes do 100 machines need to make 100 parts? -> 5
+
+--- D. Two-step reasoning (12) ---
+D1  Anna has 3 boxes with 8 apples each. She gives away 5 apples. How many apples does she have left?       -> 19
+D2  A shirt costs 40 euros and is reduced by 20%. What is the new price in euros?                           -> 32
+D3  Tom is 4 years older than Sara. Sara is 11. How old will Tom be in 5 years?                             -> 20
+D4  Lena buys 4 notebooks for 3 euros each and pays with 25 euros. How much change does she get in euros?   -> 13   (4x3=12, 25-12=13)
+D5  A rectangle is 7 cm long and 4 cm wide. What is its perimeter in cm?                                    -> 22   (7+4=11, 2x11=22)
+D6  A train leaves at 14:20. The trip takes 1 hour and 50 minutes. At what time does it arrive?             -> 16:10
+D7  A book has 100 pages. Max has read 28 pages. He reads 12 pages per day. How many more days does he need to finish the book? -> 6   (100-28=72, 72/12=6)
+D8  A car uses 6 liters of fuel per 100 km. How many liters does it use for 250 km?                         -> 15   (6/100=0.06, 0.06x250=15)
+D9  A class has 30 students. 40% of them are girls. How many boys are in the class?                         -> 18   (40% of 30=12, 30-12=18)
+D10 Ben has 50 euros. He spends half of it and then 8 euros more. How many euros does he have left?         -> 17   (50/2=25, 25-8=17)
+D11 A box holds 6 eggs. How many boxes are needed for 45 eggs?                                              -> 8    (45/6=7.5, round up to 8)
+D12 A worker earns 15 euros per hour and works 8 hours per day. How much does he earn in 5 days in euros?   -> 600  (15x8=120, 120x5=600)
+
+NOTES / LIMITS
+- 40 questions: one question = 2.5 percentage points.
+- The script marks OK/BAD automatically, but some correct answers can be marked BAD
+  (e.g. "600.00", or a long sentence for C8). Check every BAD line yourself.

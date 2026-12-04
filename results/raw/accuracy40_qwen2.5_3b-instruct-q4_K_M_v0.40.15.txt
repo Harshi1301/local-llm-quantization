@@ -1,0 +1,52 @@
+﻿Model: qwen2.5:3b-instruct-q4_K_M
+Ollama version: 0.40.15
+Question set: v2 (40 questions)
+Date: 2026-12-03T19:28:04
+
+A1 [OK ] key=Canberra | answer: Canberra
+A2 [OK ] key=Au | answer: Au
+A3 [OK ] key=Mercury | answer: Mercury
+A4 [OK ] key=Shakespeare | answer: William Shakespeare
+A5 [OK ] key=Pacific | answer: The largest ocean on Earth is the Pacific Ocean.
+A6 [OK ] key=366 | answer: 366
+A7 [OK ] key=Ottawa | answer: Ottawa
+A8 [OK ] key=Jupiter | answer: Jupiter
+B1 [OK ] key=102 | answer: 102
+B2 [OK ] key=60 | answer: 60
+B3 [OK ] key=12 | answer: 12
+B4 [OK ] key=846 | answer: 846
+B5 [OK ] key=642 | answer: 642
+B6 [OK ] key=225 | answer: 225
+B7 [OK ] key=91 | answer: 91
+B8 [OK ] key=0.75 | answer: 0.75
+C1 [OK ] key=0.8 | answer: 0.8
+C2 [OK ] key=3 | answer: 3
+C3 [OK ] key=32 | answer: 32
+C4 [OK ] key=25 | answer: 25
+C5 [OK ] key=15 | answer: 15
+C6 [OK ] key=V | answer: V
+C7 [OK ] key=Thursday | answer: Thursday
+C8 [OK ] key=12 | answer: 12
+C9 [OK ] key=No | answer: No
+C10 [OK ] key=John | answer: John
+C11 [OK ] key=carrot | answer: carrot
+C12 [BAD] key=5 | answer: 10 minutes
+D1 [BAD] key=19 | answer: 29
+D2 [OK ] key=32 | answer: 32 euros
+D3 [OK ] key=20 | answer: Tom will be 20 years old in 5 years.
+D4 [OK ] key=13 | answer: 13 euros
+D5 [OK ] key=22 | answer: 22 cm
+D6 [OK ] key=16:10 | answer: 16:10
+D7 [OK ] key=6 | answer: 6 days
+D8 [BAD] key=15 | answer: 25 liters
+D9 [BAD] key=18 | answer: 14 boys
+D10 [BAD] key=17 | answer: 24 euros
+D11 [BAD] key=8 | answer: 7
+D12 [OK ] key=600 | answer: 600 euros
+
+Group A : 8 / 8
+Group B : 8 / 8
+Group C : 11 / 12
+Group D : 7 / 12
+SCORE: 34 / 40
+Check every BAD line yourself (correct answers can be marked BAD, e.g. 600.00).
